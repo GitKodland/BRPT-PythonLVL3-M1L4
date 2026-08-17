@@ -1,0 +1,1 @@
+token = "Cole o token do seu bot aqui"
